@@ -38,8 +38,8 @@ Another Note: This tutorial assumes the μHigh compiler has fully implemented th
 If any features are not yet implemented, you can still learn the syntax and concepts, and apply them once they are available.
 
 
-Note: parenthesis are not required in sif/for, while, do and using statements. 
-you can add them but you must complete the opisite side for the expression to be complete, Eg no
+Note: parenthesis are not required in if/for, while, do and using statements. 
+you can add them but you must complete the opposite side for the expression to be complete, Eg no
 ```
 if (name != null {
   Print("meow")
