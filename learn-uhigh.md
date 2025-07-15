@@ -107,13 +107,7 @@ Console.WriteLine("Age: " + age.ToString())  // Converting numbers to strings
 ### Input from User
 
 ```go
-public static func input(prompt: string): string {
-    if prompt != null {
-        Console.Write(prompt)
-    }
-    return Console.ReadLine() ?? ""
-}
-
+using StdLib
 // Usage
 var userName = IO.Input("What's your name? ")
 Console.WriteLine("Hello, " + userName + "!")
