@@ -540,8 +540,8 @@ Congratulations! You've learned the basics of μHigh programming. Here are some 
 
 ### Useful Resources
 
-- [Language Reference](../LANGUAGE.md) - Complete syntax documentation
-- [README](../README.md) - Project overview and setup
-- [Feature Roadmap](../features/v1impl.md) - Upcoming language features
+- [Language Reference](../blob/stable/LANGUAGE.md) - Complete syntax documentation
+- [README](../blob/stable/README.md) - Project overview and setup
+- [Feature Roadmap](../blob/stable/features/v1impl.md) - Upcoming language features
 
 Happy coding with μHigh! 🚀
