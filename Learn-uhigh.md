@@ -1,4 +1,4 @@
-# Learn μHigh Programming Language
+# Learn the μHigh Programming Language
 
 Welcome to the official μHigh tutorial! This guide will teach you the μHigh programming language from the ground up, with hands-on examples and exercises.
 
@@ -21,13 +21,12 @@ Welcome to the official μHigh tutorial! This guide will teach you the μHigh pr
 
 Before we begin coding, make sure you have μHigh set up:
 
-1. Clone the repository and build the compiler
+1. Clone the repository.
+3. Run the provided install script to install uhigh
 2. Create a new file with the `.uh` extension, or use the interactive REPL
-3. Run the provided install script to set up your environment
-4. Open your favorite text editor or IDE (like Visual Studio Code)
+4. Open your favorite text editor or IDE
 5. Start writing your μHigh programs!
-6. Run the compiler to see your code in action with `uhigh yourfile.uh`
-7. Or experiment interactively with `uhigh repl`
+6. Run the compiler with `uhigh yourfile.uh`
 
 **Quick Start with REPL**: If you want to try μHigh immediately without creating files, start the interactive REPL with `uhigh repl` and begin typing μHigh expressions and statements.
 
@@ -65,9 +64,9 @@ namespace MyFirstApp
 ```
 
 **What's happening here?**
-- `namespace` groups related code together
-- `class Program` defines a class named Program
-- `public static func Main` is the entry point of your program
+- `namespace` groups related code together (usually a entire program / library will have one namespace)
+- `class Program` defines a class named Program (also groups code but more specific, usually one per file)
+- `public static func Main` is the code that gets executed first
 - `Console.WriteLine()` prints text to the screen
 
 **Try it yourself:** Change the message to say "Hello, μHigh!" instead.
@@ -79,10 +78,10 @@ Variables store data that can change, while constants store data that never chan
 ### Variables
 
 ```go
-// Declare a variable
-var message: string
-var count: int
-var price: float
+// Declare 3 variables
+var message: string // a variable called message that stores a string
+var count: int      // a variable called count that stores a int (number)
+var price: float    // a variable called price that stores a float (numbers like 0.1)
 
 // Declare and assign at the same time
 var name: string = "Alice"
@@ -162,7 +161,7 @@ var lowercase = fullName.ToLower()
 ```
 
 Note: Any method that is default in C# is also available in μHigh, such as `ToUpper()`, `ToLower()`, `Length`, etc.
-Please refer to the CSharp documentation for more details on these methods.
+Please refer to the [CSharp documentation](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/) for more details on these methods.
 
 **Exercise:** Create a program that asks for your first and last name, then displays your full name in uppercase.
 
@@ -212,10 +211,10 @@ var notSunny = !isSunny          // NOT: false
 var counter = 10
 
 counter = counter + 5  // Traditional way
-counter += 5           // Shorthand: same as above
-counter -= 3           // Subtract and assign
-counter *= 2           // Multiply and assign
-counter /= 4           // Divide and assign
+counter += 5           // Increment by 5
+counter -= 3           // Decrement by 3
+counter *= 2           // Multiply by 2 and store in the variable
+counter /= 4           // Divide by 4 and store in variable
 
 counter++              // Increment by 1
 counter--              // Decrement by 1
@@ -334,7 +333,8 @@ public static func describeRectangle(w: float, h: float): void {
 
 ## Classes and Objects
 
-Classes are blueprints for creating objects. Objects are instances of classes.
+Classes are blueprints for creating objects. Objects are instances of classes. <br>
+Normally there is one class per file (but there can be more)
 
 ### Your First Class
 
@@ -379,7 +379,8 @@ person1.haveBirthday()
 
 ## Namespaces
 
-Namespaces organize your code and prevent naming conflicts.
+Namespaces organize your code and prevent naming conflicts. <br>
+Normally every project have one workspace (but can have more)
 
 ```go
 namespace MyCompany.Utils {
@@ -423,7 +424,7 @@ match command  {
 ```
 
 ### Static Methods and Fields
-
+Static methods and fields do not rely on a instance of the class, and therefore can be accessed without a instance of the class.
 ```go
 public class MathUtils {
     public static field PI: float = 3.14159
@@ -464,7 +465,9 @@ namespace MyApp.Models {
 }
 ```
 
-### 3. Comment Your Code
+### 3. Comment Your Code (where needed)
+Here the first comment can be removed because it can be inferred that the `calculateCompoundInterest` function calculates compound <br>
+The second comment is useful because it is not immediately obvious what the formula is.
 ```go
 // Calculate the compound interest
 // Formula: A = P(1 + r/n)^(nt)
@@ -533,7 +536,7 @@ Congratulations! You've learned the basics of μHigh programming. Here are some 
 1. **Explore the Standard Library**: Learn about built-in .NET classes and methods
 2. **Build Projects**: Start with small programs and gradually make them more complex
 3. **Read the Language Reference**: Check out [LANGUAGE.md](../LANGUAGE.md) for detailed syntax
-4. **Join the Community**: Contribute to the μHigh project or help other learners
+4. **Join the Community**: Contribute to the μHigh project and [join our discord](https://discord.gg/Bk9GsB9Bn2)
 
 ### Useful Resources
 
