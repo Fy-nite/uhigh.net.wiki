@@ -334,7 +334,7 @@ public class Person {
     private field age: int
     
     // Constructor initializes the object
-    public func constructor(personName: string, personAge: int) {
+    public Person(personName: string, personAge: int) {
         this.name = personName
         this.age = personAge
     }
