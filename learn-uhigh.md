@@ -37,6 +37,17 @@ Note: μHigh is designed to be similar to C# and Java, so if you have experience
 Another Note: This tutorial assumes the μHigh compiler has fully implemented the features discussed here, so make sure you have the latest version.
 If any features are not yet implemented, you can still learn the syntax and concepts, and apply them once they are available.
 
+
+Note: parenthesis are not required in sif/for, while, do and using statements. 
+you can add them but you must complete the opisite side for the expression to be complete, Eg no
+```
+if (name != null {
+  Print("meow")
+}
+```
+
+
+
 ## Your First Program
 
 Let's start with the traditional "Hello, World!" program:
