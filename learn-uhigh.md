@@ -108,7 +108,7 @@ Console.WriteLine("Age: " + age.ToString())  // Converting numbers to strings
 
 ```go
 public static func input(prompt: string): string {
-    if (rompt != null {
+    if prompt != null {
         Console.Write(prompt)
     }
     return Console.ReadLine() ?? ""
